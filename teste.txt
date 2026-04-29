@@ -1,0 +1,110 @@
+Reunião: Planejamento de Produto – Q3
+Data: 12/06/2026
+Participantes: João (PM), Ana (Engenharia), Carlos (Dados), Mariana (CS), Lucas (Design)
+
+João: Fala pessoal, tão me ouvindo?
+Ana: Sim, sim.
+Carlos: Aqui tá ok.
+Mariana: Acho que sim… só um segundo… agora foi.
+Lucas: Tô ouvindo também.
+
+João: Boa. Então, é… a ideia da reunião de hoje é alinhar prioridades pro Q3, principalmente aquele ponto de analytics que a gente comentou semana passada.
+
+Mariana: Uhum, isso tá pegando bastante… tipo, bastante mesmo.
+
+João: Pode falar.
+
+Mariana: Não, é que assim… vários clientes tão reclamando que… enfim, eles não conseguem ver direito os dados, aí acabam exportando tudo.
+
+Carlos: É, isso acontece mesmo. Tipo, a gente já tem os dados no warehouse, mas… é… como que eu explico… não tá fácil acessar.
+
+Ana: É, o problema não é nem o dado em si, é mais a forma como a gente disponibiliza isso.
+
+João: Tipo UX então?
+
+Lucas: UX e também expectativa, né. Às vezes o cliente espera algo tipo… sei lá, um Power BI.
+
+Mariana: Exato! Eles falam isso direto.
+
+Ana: Mas aí também complica, porque… assim, se a gente tentar fazer algo muito flexível, pode quebrar performance.
+
+Carlos: Sim, principalmente com query dinâmica.
+
+João: Tá, então deixa eu ver se entendi — a gente precisa melhorar visualização, mas sem explodir o backend?
+
+Ana: Basicamente isso.
+
+Lucas: Eu acho que dá pra ir por um caminho mais simples no começo.
+
+João: Tipo?
+
+Lucas: Dashboards prontos. Tipo, já com os KPIs principais. Nada muito customizável agora.
+
+Mariana: Isso ajudaria MUITO, sério.
+
+Carlos: Concordo. Inclusive dá pra pré-calcular várias coisas.
+
+Ana: Isso facilita bastante do nosso lado também.
+
+João: Tá, gostei. Então seria tipo um MVP de analytics?
+
+Lucas: É, exatamente.
+
+Mariana: E depois evolui conforme feedback.
+
+João: Makes sense.
+
+Ana: Só… uma coisa — a gente precisa ver capacidade do time, porque tem bastante coisa acumulada ainda.
+
+João: Sim, justo.
+
+Carlos: Inclusive tem umas pipelines que ainda tão meio instáveis…
+
+Ana: Pois é.
+
+João: Tá, então talvez a gente precise priorizar isso bem.
+
+Mariana: Eu só queria reforçar que isso impacta churn, tá? Tipo, já perdi cliente por causa disso.
+
+João: Sério?
+
+Mariana: Sim, uns dois ou três pelo menos.
+
+Carlos: Isso muda bastante o peso da decisão.
+
+João: Com certeza.
+
+Lucas: A gente pode medir depois também, tipo… adoção do dashboard.
+
+Carlos: Sim, e redução de exportações.
+
+Ana: Boa.
+
+João: Beleza, então vamos organizar:
+
+— Lucas começa wireframe
+— Ana vê esforço técnico
+— Carlos define métricas
+— Mariana levanta mais feedback
+
+Mariana: Ok.
+
+Ana: Beleza.
+
+Carlos: Fechado.
+
+Lucas: Vou começar hoje.
+
+João: Boa. Ah, última coisa — vamos marcar um check na semana que vem?
+
+Mariana: Pode ser.
+
+Ana: Pra mim ok.
+
+Carlos: Também.
+
+Lucas: Fechado.
+
+João: Então é isso… valeu pessoal!
+
+Todos: Valeu! / Obrigado / Até mais

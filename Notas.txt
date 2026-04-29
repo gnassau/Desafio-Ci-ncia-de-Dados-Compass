@@ -1,0 +1,2 @@
+fonte: https://www.kaggle.com/datasets/abhishekunnam/meeting-transcripts/data?select=train_df.csv
+https://console.groq.com/docs/models#get-all-available-models
